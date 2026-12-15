@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <title>Pets | Rafeeq – Pet Adoption</title>
 
-  <link rel="stylesheet" href="pet_style.css">
+  <!-- Shared project stylesheet (header, nav, footer, buttons + pets page styles) -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body id="top">
@@ -24,7 +25,10 @@
 
   <div class="page">
 
-    <!-- Browse by type -->
+    <!-- Browse by type
+         NOTE: these #cats / #dogs / #rabbits buttons are the real browsing
+         feature right now. They are same-page links that jump to each
+         section's id below (no JavaScript needed). -->
     <h1>Browse Pets</h1>
     <p class="intro">Choose a type of pet, then click a card to see more details.</p>
 
@@ -34,7 +38,10 @@
       <a href="#rabbits" class="btn type-btn">Rabbits</a>
     </div>
 
-    <!-- Filters -->
+    <!-- Filters
+         NOTE: this form is NON-FUNCTIONAL for now. Filtering needs
+         JavaScript, which we haven't added yet (Phase 1 = HTML/CSS only).
+         It is here for layout/structure. Use the browse buttons above. -->
     <form class="filters" action="pets.html" method="get">
       <label for="type">Type:</label>
       <select name="type" id="type">
@@ -55,11 +62,17 @@
       <input type="submit" value="Search" class="btn">
     </form>
 
+    <!-- TODO for [teammate name]: the images/ folder is empty for now.
+         Please add these 9 photos to it (same file names):
+         luna.jpg, oliver.jpg, mishmish.jpg, max.jpg, bella.jpg,
+         rocky.jpg, snowball.jpg, coco.jpg, thumper.jpg -->
+
     <!-- Cats -->
     <section class="pet-section" id="cats">
       <h2>Cats</h2>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/luna.jpg -->
         <img src="images/luna.jpg" alt="Luna">
         <h3>Luna</h3>
         <p>Female - Young - Domestic Short Hair</p>
@@ -67,6 +80,7 @@
       </div>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/oliver.jpg -->
         <img src="images/oliver.jpg" alt="Oliver">
         <h3>Oliver</h3>
         <p>Male - Adult - Persian</p>
@@ -74,6 +88,7 @@
       </div>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/mishmish.jpg -->
         <img src="images/mishmish.jpg" alt="Mishmish">
         <h3>Mishmish</h3>
         <p>Female - Baby - Tabby</p>
@@ -86,6 +101,7 @@
       <h2>Dogs</h2>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/max.jpg -->
         <img src="images/max.jpg" alt="Max">
         <h3>Max</h3>
         <p>Male - Adult - Golden Retriever</p>
@@ -93,6 +109,7 @@
       </div>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/bella.jpg -->
         <img src="images/bella.jpg" alt="Bella">
         <h3>Bella</h3>
         <p>Female - Baby - Husky Mix</p>
@@ -100,6 +117,7 @@
       </div>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/rocky.jpg -->
         <img src="images/rocky.jpg" alt="Rocky">
         <h3>Rocky</h3>
         <p>Male - Senior - German Shepherd</p>
@@ -112,6 +130,7 @@
       <h2>Rabbits</h2>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/snowball.jpg -->
         <img src="images/snowball.jpg" alt="Snowball">
         <h3>Snowball</h3>
         <p>Female - Young - Holland Lop</p>
@@ -119,6 +138,7 @@
       </div>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/coco.jpg -->
         <img src="images/coco.jpg" alt="Coco">
         <h3>Coco</h3>
         <p>Male - Adult - Mini Rex</p>
@@ -126,6 +146,7 @@
       </div>
 
       <div class="pet-card">
+        <!-- TODO [teammate name]: add images/thumper.jpg -->
         <img src="images/thumper.jpg" alt="Thumper">
         <h3>Thumper</h3>
         <p>Male - Baby - Lionhead</p>
