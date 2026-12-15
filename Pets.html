@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Our Pets | Rafeeq - Pet Adoption</title>
+  <title>Pets | Rafeeq – Pet Adoption</title>
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -22,114 +22,120 @@
     <a class="nav" href="about.html">About</a>
   </div>
 
-  <!-- Browse by type -->
-  <div class="browse">
-    <h2>Browse Pets</h2>
-    <a href="#cats" class="type-btn">Cats</a>
-    <a href="#dogs" class="type-btn">Dogs</a>
-    <a href="#rabbits" class="type-btn">Rabbits</a>
+  <div class="page">
+
+    <!-- Browse by type -->
+    <h1>Browse Pets</h1>
+    <p class="intro">Choose a type of pet, then click a card to see more details.</p>
+
+    <div class="browse">
+      <a href="#cats" class="btn type-btn">Cats</a>
+      <a href="#dogs" class="btn type-btn">Dogs</a>
+      <a href="#rabbits" class="btn type-btn">Rabbits</a>
+    </div>
+
+    <!-- Filters -->
+    <form class="filters" action="pets.html" method="get">
+      <label for="type">Type:</label>
+      <select name="type" id="type">
+        <option>All</option>
+        <option>Cats</option>
+        <option>Dogs</option>
+        <option>Rabbits</option>
+      </select>
+
+      <label for="age">Age:</label>
+      <select name="age" id="age">
+        <option>Any</option>
+        <option>Baby</option>
+        <option>Adult</option>
+        <option>Senior</option>
+      </select>
+
+      <input type="submit" value="Search" class="btn">
+    </form>
+
+    <!-- Cats -->
+    <section class="pet-section" id="cats">
+      <h2>Cats</h2>
+
+      <div class="pet-card">
+        <img src="images/luna.jpg" alt="Luna">
+        <h3>Luna</h3>
+        <p>Female - Young - Domestic Short Hair</p>
+        <a href="pet-details.html#luna">View Details</a>
+      </div>
+
+      <div class="pet-card">
+        <img src="images/oliver.jpg" alt="Oliver">
+        <h3>Oliver</h3>
+        <p>Male - Adult - Persian</p>
+        <a href="pet-details.html#oliver">View Details</a>
+      </div>
+
+      <div class="pet-card">
+        <img src="images/mishmish.jpg" alt="Mishmish">
+        <h3>Mishmish</h3>
+        <p>Female - Baby - Tabby</p>
+        <a href="pet-details.html#mishmish">View Details</a>
+      </div>
+    </section>
+
+    <!-- Dogs -->
+    <section class="pet-section" id="dogs">
+      <h2>Dogs</h2>
+
+      <div class="pet-card">
+        <img src="images/max.jpg" alt="Max">
+        <h3>Max</h3>
+        <p>Male - Adult - Golden Retriever</p>
+        <a href="pet-details.html#max">View Details</a>
+      </div>
+
+      <div class="pet-card">
+        <img src="images/bella.jpg" alt="Bella">
+        <h3>Bella</h3>
+        <p>Female - Baby - Husky Mix</p>
+        <a href="pet-details.html#bella">View Details</a>
+      </div>
+
+      <div class="pet-card">
+        <img src="images/rocky.jpg" alt="Rocky">
+        <h3>Rocky</h3>
+        <p>Male - Senior - German Shepherd</p>
+        <a href="pet-details.html#rocky">View Details</a>
+      </div>
+    </section>
+
+    <!-- Rabbits -->
+    <section class="pet-section" id="rabbits">
+      <h2>Rabbits</h2>
+
+      <div class="pet-card">
+        <img src="images/snowball.jpg" alt="Snowball">
+        <h3>Snowball</h3>
+        <p>Female - Young - Holland Lop</p>
+        <a href="pet-details.html#snowball">View Details</a>
+      </div>
+
+      <div class="pet-card">
+        <img src="images/coco.jpg" alt="Coco">
+        <h3>Coco</h3>
+        <p>Male - Adult - Mini Rex</p>
+        <a href="pet-details.html#coco">View Details</a>
+      </div>
+
+      <div class="pet-card">
+        <img src="images/thumper.jpg" alt="Thumper">
+        <h3>Thumper</h3>
+        <p>Male - Baby - Lionhead</p>
+        <a href="pet-details.html#thumper">View Details</a>
+      </div>
+    </section>
+
+    <p class="intro"><a href="#top">Back to top</a></p>
+
   </div>
-
-  <!-- Filters -->
-  <form class="filters" action="pets.html" method="get">
-    <label for="type">Type:</label>
-    <select name="type" id="type">
-      <option>All</option>
-      <option>Cats</option>
-      <option>Dogs</option>
-      <option>Rabbits</option>
-    </select>
-
-    <label for="age">Age:</label>
-    <select name="age" id="age">
-      <option>Any</option>
-      <option>Baby</option>
-      <option>Adult</option>
-      <option>Senior</option>
-    </select>
-
-    <input type="submit" value="Search">
-  </form>
-
-  <!-- Cats -->
-  <section class="pet-section" id="cats">
-    <h2>Cats</h2>
-
-    <div class="card">
-      <img src="images/luna.jpg" alt="Luna">
-      <h3>Luna</h3>
-      <p>Female - Young - Domestic Short Hair</p>
-      <a href="pet-details.html#luna" class="details">View Details</a>
-    </div>
-
-    <div class="card">
-      <img src="images/oliver.jpg" alt="Oliver">
-      <h3>Oliver</h3>
-      <p>Male - Adult - Persian</p>
-      <a href="pet-details.html#oliver" class="details">View Details</a>
-    </div>
-
-    <div class="card">
-      <img src="images/mishmish.jpg" alt="Mishmish">
-      <h3>Mishmish</h3>
-      <p>Female - Baby - Tabby</p>
-      <a href="pet-details.html#mishmish" class="details">View Details</a>
-    </div>
-  </section>
-
-  <!-- Dogs -->
-  <section class="pet-section" id="dogs">
-    <h2>Dogs</h2>
-
-    <div class="card">
-      <img src="images/max.jpg" alt="Max">
-      <h3>Max</h3>
-      <p>Male - Adult - Golden Retriever</p>
-      <a href="pet-details.html#max" class="details">View Details</a>
-    </div>
-
-    <div class="card">
-      <img src="images/bella.jpg" alt="Bella">
-      <h3>Bella</h3>
-      <p>Female - Baby - Husky Mix</p>
-      <a href="pet-details.html#bella" class="details">View Details</a>
-    </div>
-
-    <div class="card">
-      <img src="images/rocky.jpg" alt="Rocky">
-      <h3>Rocky</h3>
-      <p>Male - Senior - German Shepherd</p>
-      <a href="pet-details.html#rocky" class="details">View Details</a>
-    </div>
-  </section>
-
-  <!-- Rabbits -->
-  <section class="pet-section" id="rabbits">
-    <h2>Rabbits</h2>
-
-    <div class="card">
-      <img src="images/snowball.jpg" alt="Snowball">
-      <h3>Snowball</h3>
-      <p>Female - Young - Holland Lop</p>
-      <a href="pet-details.html#snowball" class="details">View Details</a>
-    </div>
-
-    <div class="card">
-      <img src="images/coco.jpg" alt="Coco">
-      <h3>Coco</h3>
-      <p>Male - Adult - Mini Rex</p>
-      <a href="pet-details.html#coco" class="details">View Details</a>
-    </div>
-
-    <div class="card">
-      <img src="images/thumper.jpg" alt="Thumper">
-      <h3>Thumper</h3>
-      <p>Male - Baby - Lionhead</p>
-      <a href="pet-details.html#thumper" class="details">View Details</a>
-    </div>
-  </section>
-
-  <p style="text-align: center;"><a href="#top">Back to top</a></p>
 
   <div class="site-footer">
     <p>Rafeeq – Pet Adoption</p>
