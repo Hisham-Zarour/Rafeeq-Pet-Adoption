@@ -2,7 +2,7 @@
 
 Pet photos for pets.html go here.
 
-TODO for Ahmad: please add these 9 photos (use these exact names):
+TODO for Ahmad: please add these 11 photos (use these exact names):
 
 - luna.jpg
 - oliver.jpg
