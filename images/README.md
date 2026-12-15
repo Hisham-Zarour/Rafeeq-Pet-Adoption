@@ -2,7 +2,7 @@
 
 Pet photos for pets.html go here.
 
-TODO for [teammate name]: please add these 9 photos (use these exact names):
+TODO for Ahmad: please add these 9 photos (use these exact names):
 
 - luna.jpg
 - oliver.jpg
@@ -13,5 +13,3 @@ TODO for [teammate name]: please add these 9 photos (use these exact names):
 - snowball.jpg
 - coco.jpg
 - thumper.jpg
-
-(Git doesn't save empty folders, so this file keeps the images/ folder in the repo.)
