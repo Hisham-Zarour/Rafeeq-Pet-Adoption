@@ -198,7 +198,7 @@ th {
 
 /* ----- Pets page (pets.html) — Part by Hisham ----- */
 
-/* browse / .type-btn : Cats / Dogs / Rabbits buttons (used together with the shared .btn class)*/
+/* browse / type-btn : Cats / Dogs / Rabbits buttons (used together with the shared btn class)*/
 .browse {
   text-align: center;
   margin-bottom: 20px;
