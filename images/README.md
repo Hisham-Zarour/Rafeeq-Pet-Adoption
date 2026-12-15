@@ -10,6 +10,8 @@ TODO for Ahmad: please add these 9 photos (use these exact names):
 - max.jpg
 - bella.jpg
 - rocky.jpg
+- rex.jpg
 - snowball.jpg
 - coco.jpg
 - thumper.jpg
+- snow.jpg
